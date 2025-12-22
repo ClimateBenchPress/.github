@@ -4,4 +4,4 @@ This organization contains all the necessary code to run and evaluate ClimateBen
 
 The two main repositories are:
 - [data-loader](https://github.com/ClimateBenchPress/data-loader): Contains the code to download the benchmark input data.
-- compressor: Functionality to evaluate a sweep of benchmark compressors on the input data (coming soon!).
+- [compressor](https://github.com/ClimateBenchPress/compressor): Functionality to evaluate a sweep of benchmark compressors on the input data (coming soon!).
